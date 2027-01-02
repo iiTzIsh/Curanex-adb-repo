@@ -50,4 +50,10 @@ flowchart LR
 ![Catalog](docs/images/catalog.png)
 
 ### Dashboard
-![Dashboard](docs/images/dashboard.png)
+![Dashboard](docs/images/d1.png)
+![Dashboard](docs/images/d2.1.png)
+![Dashboard](docs/images/d2.3.png)
+![Dashboard](docs/images/d3.1.png)
+![Dashboard](docs/images/d3.2.png)
+![Dashboard](docs/images/d4.1.png)
+![Dashboard](docs/images/d4.2.png)
